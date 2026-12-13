@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff8eb">
+  <meta name="description" content="SUNDAY THEORY — Coffee, pastries and conversations. Find your favourite corner, cup and conversation.">
+  <title>SUNDAY THEORY — Coffee & Conversations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">GOOD COFFEE. SLOW MOMENTS. <span>✳</span> EVERY DAY FEELS LIKE SUNDAY.</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Sunday Theory home">sunday<span>theory.</span><i>®</i></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#story">Our story</a><a href="#menu">The menu</a><a href="#gallery">The space</a><a href="#visit">Find us</a>
+      <a class="nav-cta" href="#visit">Come on in <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-pad" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEIGHBOURHOOD HAPPY PLACE</p>
+        <h1>A little sip<br>of <em>something</em><br><span class="sun-word">sunny.</span></h1>
+        <p class="hero-intro">Coffee worth slowing down for. Bakes worth sharing. And conversations that turn an ordinary day into your favourite one.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#menu">Explore the menu <span>↗</span></a><a class="text-link" href="#story">Get to know us <span>↓</span></a></div>
+        <div class="hero-note"><span class="scribble-star">✳</span><span>Made with love,<br>served with a little sunshine.</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-photo photo-main"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1100&q=85" alt="Freshly brewed coffee on a cafe table"></div>
+        <div class="hero-photo photo-small"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=85" alt="Barista coffee with latte art"></div>
+        <div class="hero-sticker"><span>BREWED<br>FOR THE<br>GOOD DAYS</span><b>✳</b></div>
+        <span class="art-caption">FIG. 01 — THE DAILY RITUAL</span>
+      </div>
+      <div class="hero-bottom"><span>COFFEE · BAKES · GOOD COMPANY</span><span>SCROLL A LITTLE <b>↓</b></span></div>
+    </section>
+
+    <section class="ticker" aria-label="Our philosophy"><div>GOOD THINGS TAKE TIME <b>✳</b> TAKE YOUR TIME <b>✳</b> GOOD THINGS TAKE TIME <b>✳</b> TAKE YOUR TIME <b>✳</b></div></section>
+
+    <section class="story section-pad" id="story">
+      <div class="section-kicker">01 / A LITTLE ABOUT US</div>
+      <div class="story-grid">
+        <div class="story-image-wrap"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=85" alt="Coffee being carefully prepared by a barista"><span class="image-tag">THE ART OF THE EVERYDAY</span></div>
+        <div class="story-copy"><p class="eyebrow">NOT JUST A COFFEE STOP</p><h2>Life happens<br>between <em>sips.</em></h2><p>Sunday Theory started with a simple thought: what if your favourite part of the day had a place of its own?</p><p>So we made one. A warm, colourful little corner for thoughtful coffee, fresh-from-the-oven treats and the kind of company that makes you forget to check your phone.</p><a class="text-link underline-link" href="#visit">Make yourself at home <span>↗</span></a></div>
+      </div>
+      <div class="story-foot"><span>GOOD COFFEE IS A LOVE LANGUAGE.</span><span>EST. IN A DAYDREAM <b>✳</b></span></div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-kicker">02 / SOMETHING DELICIOUS</div>
+      <div class="section-heading"><div><p class="eyebrow">THE GOOD STUFF</p><h2>A menu with<br><em>good taste.</em></h2></div><p>From your first coffee to that “one more bite” moment. Made fresh, always.</p></div>
+      <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+        <button class="menu-tab active" data-category="coffee" role="tab" aria-selected="true">Coffee & drinks <span>01</span></button>
+        <button class="menu-tab" data-category="bakery" role="tab" aria-selected="false">Bakery & desserts <span>02</span></button>
+        <button class="menu-tab" data-category="signature" role="tab" aria-selected="false">Signature things <span>03</span></button>
+      </div>
+      <div class="menu-content">
+        <div class="menu-photo"><img id="menu-image" src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85" alt="Iced coffee in a glass"></div>
+        <div class="menu-list" id="menu-list" aria-live="polite">
+          <article class="menu-item"><div><h3>Brown sugar oat latte</h3><p>Double espresso, oat milk, house-made brown sugar.</p></div><strong>₹220</strong></article>
+          <article class="menu-item"><div><h3>Cloud nine cappuccino</h3><p>Silky microfoam, rich espresso, a little cocoa.</p></div><strong>₹190</strong></article>
+          <article class="menu-item"><div><h3>Cold brew tonic</h3><p>Slow-steeped coffee, sparkling tonic, citrus.</p></div><strong>₹210</strong></article>
+          <article class="menu-item"><div><h3>Vanilla bean matcha</h3><p>Bright matcha, creamy milk, real vanilla.</p></div><strong>₹240</strong></article>
+        </div>
+      </div>
+      <p class="menu-disclaimer">A little note: menu and prices are sample content for this fictional cafe demo.</p>
+    </section>
+
+    <section class="signature section-pad" id="signature">
+      <div class="signature-top"><span>03 / THE HOUSE FAVOURITES</span><span>SMALL BATCH. BIG FEELINGS.</span></div>
+      <div class="signature-grid">
+        <div class="signature-copy"><p class="eyebrow">A SUNDAY THEORY ORIGINAL</p><h2>The <em>main</em><br>character<br>energy.</h2><p>Meet the drinks and treats that have a permanent spot on our table. A little unexpected, a lot delicious.</p><a href="#menu" class="button button-light">Meet the collection <span>↗</span></a></div>
+        <div class="signature-visual"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=1000&q=85" alt="Specialty iced coffee with a creamy finish"><div class="round-label">MADE FOR<br>THE MOMENT <b>✳</b></div><div class="signature-caption"><strong>01 / THE SUNDAY CLOUD</strong><span>Espresso · vanilla cream · cinnamon</span></div></div>
+      </div>
+    </section>
+
+    <section class="gallery-section section-pad" id="gallery">
+      <div class="section-kicker">04 / COME AS YOU ARE</div>
+      <div class="section-heading gallery-heading"><div><p class="eyebrow">A PLACE TO STAY A WHILE</p><h2>Good corners.<br><em>Better company.</em></h2></div><p>Bring your book, your best friend, your big ideas or absolutely no plans at all.</p></div>
+      <div class="gallery-grid">
+        <figure class="gallery-one"><img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=900&q=85" alt="Warm and welcoming cafe interior"><figcaption>YOUR NEW FAVOURITE CORNER</figcaption></figure>
+        <figure class="gallery-two"><img src="https://images.unsplash.com/photo-1493857671505-72967e2e2760?auto=format&fit=crop&w=800&q=85" alt="Cafe table with coffee and pastries"><figcaption>THE LITTLE PAUSE</figcaption></figure>
+        <figure class="gallery-three"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=85" alt="Sunlit cafe seating area"><figcaption>STAY FOR ANOTHER CUP</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <span class="quote-spark">✳</span><p class="eyebrow">KIND WORDS, FULL HEARTS</p><blockquote>“The kind of place where one coffee somehow turns into three hours.”</blockquote><div class="quote-credit">— A VERY HAPPY REGULAR <span>★★★★★</span></div>
+      <div class="review-dots"><span></span><span></span><span></span></div>
+    </section>
+
+    <section class="visit section-pad" id="visit">
+      <div class="section-kicker">05 / YOUR TABLE IS WAITING</div>
+      <div class="visit-grid">
+        <div class="visit-copy"><p class="eyebrow">COME FIND YOUR SUNDAY</p><h2>See you<br><em>soon-ish?</em></h2><p>Drop by for a quick pick-me-up or settle in for the afternoon. There's always room for one more.</p>
+          <div class="visit-details"><div><span>FIND OUR LITTLE CORNER</span><strong>Sunday Theory Cafe</strong><p>Demo Lane, Sample Market<br>Bhopal, Madhya Pradesh 462001</p></div><div><span>WHEN THE DOORS ARE OPEN</span><strong>Every day · 9 AM – 9 PM</strong><p>Hours shown are fictional demo details.</p></div></div>
+          <div class="visit-actions"><a class="button button-dark" href="https://www.google.com/maps/search/?api=1&query=Demo+Lane+Sample+Market+Bhopal+Madhya+Pradesh+462001" target="_blank" rel="noopener">Open map <span>↗</span></a><a class="button button-outline" href="https://wa.me/918640070690?text=Hi%20Sunday%20Theory%2C%20I%27d%20like%20to%20enquire%20about%20a%20table." target="_blank" rel="noopener">Ask about a table <span>↗</span></a></div>
+        </div>
+        <div class="visit-image"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=1000&q=85" alt="Inviting cafe interior with warm natural light"><span class="visit-stamp">GOOD<br>TO SEE<br>YOU HERE ✳</span></div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div><p class="eyebrow">A NOTE, A QUESTION, A HELLO</p><h2>Let's <em>talk.</em></h2><p class="contact-intro">Got a question, a collaboration idea or just want to say hi? Leave us a little note.</p></div>
+      <form class="contact-form" id="contact-form" novalidate>
+        <label for="name">YOUR NAME</label><input id="name" name="name" type="text" placeholder="What should we call you?" required minlength="2">
+        <label for="email">EMAIL ADDRESS</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="message">YOUR MESSAGE</label><textarea id="message" name="message" rows="3" placeholder="Tell us what's on your mind..." required minlength="5"></textarea>
+        <p class="form-status" id="form-status" aria-live="polite"></p><button class="button button-dark" type="submit">Send your note <span>↗</span></button>
+        <small>Demo form: opens WhatsApp with your message. No information is stored.</small>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top"><a class="footer-brand" href="#home">sunday<span>theory.</span><i>®</i></a><p>Take the long way.<br>Stay for one more.</p><a class="back-top" href="#home">BACK TO TOP ↑</a></div>
+    <div class="footer-bottom"><span>© 2026 SUNDAY THEORY — FICTIONAL CAFE DEMO</span><span>DESIGNED BY <a href="https://wa.me/918640070690" target="_blank" rel="noopener">ADARSH KUMAR BANDHVE ↗</a></span><span>MADE WITH A LITTLE EXTRA ☺</span></div>
+    <div class="designer-enquiry">NEED A WEBSITE FOR YOUR BUSINESS? <a href="https://wa.me/918640070690?text=Hi%2C%20I%27m%20interested%20in%20getting%20a%20website%20for%20my%20business." target="_blank" rel="noopener">LET'S BUILD SOMETHING GOOD ↗</a></div>
+  </footer>
+</body>
+</html>
